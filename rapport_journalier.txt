@@ -1,0 +1,27 @@
+========================================
+       DAILY TEMPERATURE REPORT
+========================================
+
+Date: 21/12/2026
+
+TEMPERATURE STATISTICS
+----------------------
+Total measurements: 5
+Minimum temperature: 19.00 C
+Maximum temperature: 22.00 C
+Average temperature: 20.30 C
+
+ALERT STATISTICS
+----------------
+Level 1 alerts: 0
+Level 2 alerts: 0
+Level 3 alerts: 0
+Low temperature alerts: 0
+High temperature alerts: 0
+
+ALERT DURATION
+--------------
+Total duration: 0 seconds
+========================================
+          END OF DAILY REPORT
+========================================
